@@ -1,0 +1,5 @@
+.edge-profile/
+.qoder/
+*.log
+_*.js
+_*.txt.bak
